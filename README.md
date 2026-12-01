@@ -33,6 +33,7 @@ Stock alerts are generated during inventory mutations when available quantity (o
 - `npm run lint` — run ESLint.
 - `npm run build` — verify the production build.
 - `npm run test:integration` — run isolated auth, team, site, material, supplier, inventory, purchase order, goods receiving, consumption, wastage, transfer, alert, dashboard, report, file-link, audit, and settings integration tests against a temporary MongoDB replica set; the first run may download a MongoDB test binary.
+- `npm run seed:demo -- --dry-run` — inspect the existing EUR demo tenant and planned fictional records without writing data. See [the demo guide](scripts/demo/README.md) before running `seed:demo`, `seed:demo:validate`, or `seed:demo:reset`.
 
 Never commit real secrets. Use separate resources for local, preview, test, and production environments.
 

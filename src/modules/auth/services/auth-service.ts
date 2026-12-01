@@ -20,6 +20,10 @@ const permissions: Record<OrganizationRole, readonly string[]> = {
   STOREKEEPER: ["inventory.view", "inventory.receive", "inventory.consume", "wastage.create", "transfer.dispatch", "transfer.receive"],
 };
 
+export function permissionsForRole(role: OrganizationRole): readonly string[] {
+  return permissions[role];
+}
+
 export interface CurrentIdentity {
   context: SessionContext;
   user: { id: string; name: string; email: string };

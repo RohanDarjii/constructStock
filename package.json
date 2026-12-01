@@ -9,7 +9,10 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test:integration": "vitest run"
+    "test:integration": "vitest run",
+    "seed:demo": "node --env-file=.env.local --conditions=react-server --import tsx scripts/demo/seed.ts",
+    "seed:demo:validate": "node --env-file=.env.local --conditions=react-server --import tsx scripts/demo/validate.ts",
+    "seed:demo:reset": "node --env-file=.env.local --conditions=react-server --import tsx scripts/demo/reset.ts"
   },
   "dependencies": {
     "@vercel/blob": "^2.9.0",
@@ -32,7 +35,9 @@
     "eslint-config-next": "^16.4.6",
     "mongodb-memory-server": "^11.4.0",
     "postcss": "^8.5.33",
+    "server-only": "^0.0.1",
     "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
     "typescript": "^6.0.3",
     "vitest": "^5.1.1"
   }
